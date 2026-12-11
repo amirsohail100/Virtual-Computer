@@ -9,7 +9,7 @@ Home page pe user apna OS chunta hai, aur wahi khul jata hai.
 | Windows 11                 | ✅ Available         |
 | macOS                      | ✅ Available         |
 | Windows XP                 | ✅ Available         |
-| Ubuntu Linux               | 🕒 Coming soon       |
+| Ubuntu Linux               | ✅ Available         |
 | Kali Linux                 | 🕒 Coming soon       |
 | Android                    | ✅ Available (basic) |
 | iPhone (iOS)               | 🕒 Coming soon       |
@@ -27,36 +27,6 @@ Home page pe user apna OS chunta hai, aur wahi khul jata hai.
 
 Local server (optional): `python -m http.server 8000` → http://localhost:8000
 Online dalna ho to poora folder GitHub Pages / Netlify / Vercel pe upload karo.
-
-## Folder structure
-
-```
-index.html              home page (OS chunne wala)
-css/home.css            home page styles
-js/home.js              OS list (SYSTEMS) + launch logic
-LICENSE                 education / learning use only
-CHANGELOG.md            version history
-docs/                   ARCHITECTURE, ADDING-AN-OS, SHORTCUTS, ROADMAP
-os/
-  windows/              Windows 11 (ready)
-    index.html, css/style.css
-    js/main.js          OS core: windows, taskbar, Start, tray panels
-    js/apps.js          wallpapers, file system, core apps
-    js/explorer.js      File Explorer
-    js/apps-extra.js    Mail, Calendar, Store, Photos, Clock, Camera, Weather, Recycle Bin
-    assets/             bloom-dark, bloom-light, glow (wallpapers)
-  android/              Android phone (ready, basic)
-    index.html, css/style.css
-    js/main.js          phone frame, rotation, home, apps, recents, shade
-    js/apps.js          wallpapers aur 20 apps
-    assets/             bloom, aurora, dunes (wallpapers)
-  mac/                  macOS (ready)
-    index.html, css/style.css
-    js/main.js          OS core: windows, menu bar, Dock, Launchpad, Spotlight, Control Center, Notification Center
-    js/apps.js          wallpapers, file system, sab apps
-    assets/             waves, hills, ribbons (wallpapers)
-  winxp/ ubuntu/ kali/ iphone/ nokia/ quadra/   (aage banenge)
-```
 
 ## Naya OS kaise add karein
 
