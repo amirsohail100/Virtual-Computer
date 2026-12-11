@@ -12,8 +12,8 @@ Home page pe user apna OS chunta hai, aur wahi khul jata hai.
 | Ubuntu Linux               | ✅ Available   |
 | Kali Linux                 | ✅ Available   |
 | Android                    | ✅ Available   |
-| iPhone (iOS)               | 🕒 Coming soon |
-| Nokia 3310                 | 🕒 Coming soon |
+| iPhone (iOS)               | ✅ Available   |
+| Nokia 3310                 | ✅ Available   |
 | Quadra OS (apna custom OS) | 🕒 Coming soon |
 
 > Ye project sirf **education aur learning** ke liye hai. Microsoft, Apple ya Google se koi sambandh nahi hai. Details `LICENSE` me.
