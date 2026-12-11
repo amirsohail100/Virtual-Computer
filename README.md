@@ -4,17 +4,17 @@ Browser ke andar poora operating system chalane wala project — sirf **HTML, CS
 
 Home page pe user apna OS chunta hai, aur wahi khul jata hai.
 
-| OS                         | Status               |
-| -------------------------- | -------------------- |
-| Windows 11                 | ✅ Available         |
-| macOS                      | ✅ Available         |
-| Windows XP                 | ✅ Available         |
-| Ubuntu Linux               | ✅ Available         |
-| Kali Linux                 | 🕒 Coming soon       |
-| Android                    | ✅ Available (basic) |
-| iPhone (iOS)               | 🕒 Coming soon       |
-| Nokia 3310                 | 🕒 Coming soon       |
-| Quadra OS (apna custom OS) | 🕒 Coming soon       |
+| OS                         | Status         |
+| -------------------------- | -------------- |
+| Windows 11                 | ✅ Available   |
+| macOS                      | ✅ Available   |
+| Windows XP                 | ✅ Available   |
+| Ubuntu Linux               | ✅ Available   |
+| Kali Linux                 | ✅ Available   |
+| Android                    | ✅ Available   |
+| iPhone (iOS)               | 🕒 Coming soon |
+| Nokia 3310                 | 🕒 Coming soon |
+| Quadra OS (apna custom OS) | 🕒 Coming soon |
 
 > Ye project sirf **education aur learning** ke liye hai. Microsoft, Apple ya Google se koi sambandh nahi hai. Details `LICENSE` me.
 
