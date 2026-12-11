@@ -4,21 +4,22 @@ Browser ke andar poora operating system chalane wala project — sirf **HTML, CS
 
 Home page pe user apna OS chunta hai, aur wahi khul jata hai.
 
-| OS | Status |
-|---|---|
-| Windows 11 | ✅ Available |
-| macOS | ✅ Available |
-| Windows XP | 🕒 Coming soon |
-| Ubuntu Linux | 🕒 Coming soon |
-| Kali Linux | 🕒 Coming soon |
-| Android | ✅ Available (basic) |
-| iPhone (iOS) | 🕒 Coming soon |
-| Nokia 3310 | 🕒 Coming soon |
-| Quadra OS (apna custom OS) | 🕒 Coming soon |
+| OS                         | Status               |
+| -------------------------- | -------------------- |
+| Windows 11                 | ✅ Available         |
+| macOS                      | ✅ Available         |
+| Windows XP                 | ✅ Available         |
+| Ubuntu Linux               | 🕒 Coming soon       |
+| Kali Linux                 | 🕒 Coming soon       |
+| Android                    | ✅ Available (basic) |
+| iPhone (iOS)               | 🕒 Coming soon       |
+| Nokia 3310                 | 🕒 Coming soon       |
+| Quadra OS (apna custom OS) | 🕒 Coming soon       |
 
 > Ye project sirf **education aur learning** ke liye hai. Microsoft, Apple ya Google se koi sambandh nahi hai. Details `LICENSE` me.
 
 ## Kaise chalayein
+
 1. Zip extract karo.
 2. Root ke `index.html` ko browser me kholo (home page).
 3. **Windows 11**, **macOS** ya **Android** card pe click karo.
@@ -28,6 +29,7 @@ Local server (optional): `python -m http.server 8000` → http://localhost:8000
 Online dalna ho to poora folder GitHub Pages / Netlify / Vercel pe upload karo.
 
 ## Folder structure
+
 ```
 index.html              home page (OS chunne wala)
 css/home.css            home page styles
@@ -57,11 +59,13 @@ os/
 ```
 
 ## Naya OS kaise add karein
+
 1. `os/<naam>/` folder banao aur usme `index.html` rakho (har OS apne folder me poora self-contained rahe).
 2. `js/home.js` ke `SYSTEMS` me us OS ki entry me `ready: true` aur `path: 'os/<naam>/index.html'` likho.
 3. Us OS me ek "Switch OS" option do jo `../../index.html` pe le jaye.
 
 ## Windows 11 — features
+
 - Lock screen, desktop icons, 4 wallpapers + apna wallpaper upload (drag-drop bhi), dark/light mode, accent colour
 - Taskbar (pinned + khule apps, right-click Pin/Unpin), Start menu (Pinned, All apps, Recommended, search), tray panels (hidden icons, keyboard layout, quick settings, notifications + calendar)
 - Window manager: drag, resize, minimize, maximize, close
@@ -70,6 +74,7 @@ os/
 - Run dialog, Task View, Show desktop, window snap (title bar ko screen ke kinare le jao)
 
 ## macOS — features
+
 - Login screen (koi bhi password chalega), menu bar (Apple menu, app menus File/Edit/View/Window/Help, status icons, date-time), Light / Dark mode, accent colour
 - **Dock:** magnification (hover pe icons bade hote hain), running dots, bounce animation, minimized windows, right-click → Keep in Dock / Quit, size aur auto-hide settings
 - **Launchpad** (Dock ka rocket icon ya `F4`), **Spotlight** (menu bar ka search icon ya `Ctrl + Space`: apps, files, calculator, web search), **Control Center** (Wi-Fi, Bluetooth, AirDrop, Do Not Disturb, Dark Mode, brightness, sound, Night Shift), **Notification Center** (clock pe click: notifications + calendar + weather)
@@ -81,6 +86,7 @@ os/
 - Files, notes, events aur settings browser ke `localStorage` me save hote hain
 
 ## Android — features (basic)
+
 - **Phone screen:** ek phone ke andar Android chalta hai. Phone ke baayein taraf buttons hain: **Switch OS**, **Rotate**, **Full screen** (browser) aur **Power**.
 - **Landscape:** Rotate button (ya `R` key, ya quick settings ka **Landscape** tile) dabao, phone asli phone ki tarah 90° ghoomta hai aur uske baad andar ka layout landscape me set ho jata hai. YouTube me video ke saath **⛶** dabao to poori screen ka immersive mode milta hai.
 - Lock screen (click ya upar swipe), home screen (date widget, search, dock), app drawer (upar swipe ya ⌃), recents, notification shade + quick settings (status bar pe click), heads-up notifications.
@@ -90,42 +96,44 @@ os/
 - YouTube: online videos ke liye internet chahiye (GitHub Pages ya localhost pe). Apne PC ki video file bhi chala sakte ho (**My PC**).
 
 ## Keyboard shortcuts
+
 Browsers khud kuch shortcuts rakh lete hain (Ctrl+W, Ctrl+N, Ctrl+Q, Windows key, Alt+Tab, Alt+F4), isliye virtual OS me ye alag combos hain. Poori list OS ke andar bhi milti hai: Windows me Start → All apps → **Keyboard Shortcuts**, macOS me Help menu → **Keyboard Shortcuts** (Launchpad / Spotlight me bhi).
 
 **Windows** (`Ctrl+Alt+key` = `Win+key`)
 
-| Keys | Kaam |
-|---|---|
-| `Ctrl+Alt+S` | Start menu + search |
-| `Ctrl+Alt+E` | File Explorer |
-| `Ctrl+Alt+R` | Run dialog (notepad, calc, cmd, `C:\Users`, website...) |
-| `Ctrl+Alt+D` | Desktop dikhao / wapas |
-| `Ctrl+Alt+L` | Lock screen |
-| `Ctrl+Alt+I` | Settings |
-| `Ctrl+Alt+A` | Quick settings |
-| `Ctrl+Alt+N` | Notifications + calendar |
-| `Ctrl+Alt+T` | Task View |
-| `Ctrl+Alt+K` | Task Manager |
-| `Ctrl+Alt+M` / `W` | Sab minimize / active window band |
-| `Ctrl+Alt+↑ ↓ ← →` | Maximize, restore/minimize, snap left, snap right |
+| Keys                                                                           | Kaam                                                                        |
+| ------------------------------------------------------------------------------ | --------------------------------------------------------------------------- |
+| `Ctrl+Alt+S`                                                                   | Start menu + search                                                         |
+| `Ctrl+Alt+E`                                                                   | File Explorer                                                               |
+| `Ctrl+Alt+R`                                                                   | Run dialog (notepad, calc, cmd, `C:\Users`, website...)                     |
+| `Ctrl+Alt+D`                                                                   | Desktop dikhao / wapas                                                      |
+| `Ctrl+Alt+L`                                                                   | Lock screen                                                                 |
+| `Ctrl+Alt+I`                                                                   | Settings                                                                    |
+| `Ctrl+Alt+A`                                                                   | Quick settings                                                              |
+| `Ctrl+Alt+N`                                                                   | Notifications + calendar                                                    |
+| `Ctrl+Alt+T`                                                                   | Task View                                                                   |
+| `Ctrl+Alt+K`                                                                   | Task Manager                                                                |
+| `Ctrl+Alt+M` / `W`                                                             | Sab minimize / active window band                                           |
+| `Ctrl+Alt+↑ ↓ ← →`                                                             | Maximize, restore/minimize, snap left, snap right                           |
 | Explorer: `F2` `Del` `Enter` `F5` `Backspace` `Alt+N` `Alt+Enter` `Ctrl+C/X/V` | Rename, delete, open, refresh, back, new folder, properties, copy/cut/paste |
 
 **macOS** (⌘ = `Alt` Windows keyboard pe, ya asli ⌘ key Mac keyboard pe)
 
-| Keys | Kaam |
-|---|---|
-| `Ctrl+Space` | Spotlight |
-| `F4` | Launchpad |
-| `F3` ya `Ctrl+↑` | Mission Control |
-| `Alt+J` (Alt pakdo, J dabao) ya `⌘Tab` | App switcher |
-| `Alt+Q` `W` `M` `H` `N` `,` | Quit, close window, minimize, hide, new window, Settings |
-| `Alt+Shift+M` | Sab minimize |
-| `Ctrl+Alt+F` `←` `→` `C` | Zoom, left half, right half, center |
-| `Ctrl+Alt+Esc` / `L` / `D` | Force Quit, lock, Dock hide |
+| Keys                                                                                                          | Kaam                                                                           |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| `Ctrl+Space`                                                                                                  | Spotlight                                                                      |
+| `F4`                                                                                                          | Launchpad                                                                      |
+| `F3` ya `Ctrl+↑`                                                                                              | Mission Control                                                                |
+| `Alt+J` (Alt pakdo, J dabao) ya `⌘Tab`                                                                        | App switcher                                                                   |
+| `Alt+Q` `W` `M` `H` `N` `,`                                                                                   | Quit, close window, minimize, hide, new window, Settings                       |
+| `Alt+Shift+M`                                                                                                 | Sab minimize                                                                   |
+| `Ctrl+Alt+F` `←` `→` `C`                                                                                      | Zoom, left half, right half, center                                            |
+| `Ctrl+Alt+Esc` / `L` / `D`                                                                                    | Force Quit, lock, Dock hide                                                    |
 | Finder: `Alt+Shift+N` `Alt+Backspace` `Space` `Alt+1/2` `Alt+[ ]` `Alt+↑` `Alt+O` `Alt+Shift+D` `Alt+Shift+F` | New folder, Trash, Quick Look, view, back/forward, up, open, duplicate, search |
-| Safari: `Alt+L` `Alt+R` | Address bar, reload |
+| Safari: `Alt+L` `Alt+R`                                                                                       | Address bar, reload                                                            |
 
 ## Aur padho
+
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — code ka dhancha
 - [`docs/ADDING-AN-OS.md`](docs/ADDING-AN-OS.md) — naya OS kaise jodein
 - [`docs/SHORTCUTS.md`](docs/SHORTCUTS.md) — Windows aur macOS ke saare shortcuts
@@ -133,6 +141,7 @@ Browsers khud kuch shortcuts rakh lete hain (Ctrl+W, Ctrl+N, Ctrl+Q, Windows key
 - [`CHANGELOG.md`](CHANGELOG.md) — version history
 
 ## Version history
+
 **v0.7.2** — Home page pe **Nokia 3310** (keypad phone, asli buttons aur Snake ke saath) aur **Quadra OS** (apna custom OS) ke "Coming soon" cards. LICENSE me Nokia aur Quadra ka note.
 **v0.7.1** — Android: phone ab asli angle se 90° ghoomta hai (pehle sirf shape badalta tha), 9 naye apps (Play Store, Maps, Mail, Music, Files, Weather, Contacts, Recorder, Snake), dark apps me status / navigation bar ka fix.
 **v0.7** — Android (basic): phone frame, landscape rotation, home screen, app drawer, recents, notification shade, quick settings aur 11 apps. Home page pe Android card ab "Available".
@@ -145,4 +154,5 @@ Browsers khud kuch shortcuts rakh lete hain (Ctrl+W, Ctrl+N, Ctrl+Q, Windows key
 **v0.1** — Pehla Windows 11 prototype.
 
 ## License
+
 Sirf education aur learning ke liye. Details `LICENSE` file me.
