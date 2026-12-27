@@ -1,4 +1,4 @@
-# QuadraOS 0.3
+# QuadraOS 0.4
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -13,7 +13,12 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Linux-style shell: pwd ls cd mkdir touch cat rm echo date uname neofetch clear
 - Quadra Focus: Ctrl+Shift+F dims background windows
 
+- Custom SVG icons: `node tools/make-icons.cjs` writes `assets/icons/`
+- Browser and Video (YouTube) apps; YouTube playback needs a local server such as Live Server
+- Drag and drop apps to Start menu Pinned and to the taskbar; right-click to unpin
+
 ## Changelog
+- 0.4: custom icons, Browser, Video, drag and drop pinning
 - 0.3: This PC, folders, Paint, shell commands, new icons, bigger Start menu, snapping, Focus mode
 - 0.2: glass themes, live wallpapers, search
 - 0.1: first demo
