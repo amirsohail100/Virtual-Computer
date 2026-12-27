@@ -1,0 +1,26 @@
+// Run: node tools/make-icons.cjs  ->  writes assets/icons/*.svg
+const fs = require('fs'), path = require('path');
+const out = path.join(__dirname, '..', 'assets', 'icons');
+const r = (x, y, w, h, rx, f, extra = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${f}" ${extra}/>`;
+const c = (x, y, rad, f) => `<circle cx="${x}" cy="${y}" r="${rad}" fill="${f}"/>`;
+const p = (d, f, s = 'none', w = 0) => `<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+
+const icons = {
+  pc: ['#56ccf2', '#2457d6', r(20, 24, 88, 62, 9, '#eaf6ff') + r(26, 30, 76, 50, 5, '#163a8a') + p('M26 70 52 46l20 18 12-10 18 16v10H26z', '#38d9c0') + c(86, 43, 7, '#ffd166') + p('M54 86h20l4 16H50z', '#cfe4f7') + r(40, 101, 48, 7, 3.5, '#fff')],
+  files: ['#3b4b7a', '#17213f', p('M20 36q0-8 8-8h24l10 11h38q8 0 8 8v45H20z', '#e79a12') + r(30, 42, 68, 40, 5, '#fff', 'transform="rotate(-4 64 62)"') + p('M16 56q0-7 7-7h82q7 0 7 7l-5 40q-1 7-8 7H29q-7 0-8-7z', '#ffc53d') + r(48, 74, 32, 7, 3.5, '#fff8')],
+  notes: ['#ffd86b', '#f2742c', r(28, 18, 72, 92, 10, '#fffdf5') + r(28, 18, 72, 22, 10, '#ff5d5d') + [46, 64, 82].map(x => c(x, 29, 4, '#fff')).join('') + p('M42 56h44M42 70h44M42 84h26', 'none', '#9aa4b8', 6) + p('m76 100 26-34 10 8-26 34-12 4z', '#2f6bff', '#fff', 3)],
+  paint: ['#ff8fcf', '#7b3ff2', p('M62 20C32 20 16 43 18 66c3 30 36 46 52 35 9-7-3-16 6-23s34 3 35-21c1-21-20-37-49-37z', '#fff7ef') + c(42, 48, 9, '#ff5252') + c(66, 37, 9, '#ffc727') + c(90, 50, 9, '#22c58b') + c(38, 74, 9, '#2f8cff') + p('m70 88 34-40', 'none', '#6b3b1f', 9)],
+  calc: ['#4be3ac', '#0b7a6e', r(30, 16, 68, 96, 14, '#10272b') + r(39, 26, 50, 22, 5, '#b9ffe0') + p('M66 37h16', 'none', '#0b5b4e', 6) + [0, 1, 2].flatMap(i => [0, 1, 2].map(j => r(39 + j * 18, 56 + i * 17, 13, 12, 4, j == 2 ? '#ffb020' : '#e8f3f1'))).join('')],
+  terminal: ['#4a5368', '#0c101a', r(18, 24, 92, 80, 10, '#070a12') + r(18, 24, 92, 17, 8, '#2b3346') + c(29, 33, 3.5, '#ff5f57') + c(40, 33, 3.5, '#febc2e') + c(51, 33, 3.5, '#28c840') + p('m31 57 16 13-16 13', 'none', '#5dffa8', 8) + p('M56 87h28', 'none', '#fff', 8)],
+  settings: ['#b8c2d3', '#4d5872', Array.from({ length: 8 }, (_, i) => r(55, 17, 18, 26, 6, '#fff', `transform="rotate(${i * 45} 64 64)"`)).join('') + c(64, 64, 33, '#fff') + c(64, 64, 18, '#4d5872') + c(64, 64, 8, '#56ccf2')],
+  about: ['#9d8bff', '#3d2bb8', c(64, 64, 42, '#fff') + c(64, 45, 7, '#4a34d0') + r(57, 58, 14, 36, 7, '#4a34d0')],
+  browser: ['#35e0d0', '#1653c7', c(64, 64, 45, '#eafcff') + c(64, 64, 37, '#1d6fe0') + p('M27 64h74M64 27c-28 24-28 50 0 74M64 27c28 24 28 50 0 74', 'none', '#bfefff', 3) + p('m86 34-15 37-19-13z', '#ff5d6c') + p('m42 94 10-36 19 13z', '#fff')],
+  video: ['#ff9966', '#c2185b', r(20, 48, 88, 56, 10, '#1b1030') + r(20, 26, 88, 18, 5, '#fff', 'transform="rotate(-7 64 35)"') + p('m36 39 12-16m12 13 12-16m12 13 12-16', 'none', '#1b1030', 8) + p('m53 61 29 15-29 15z', '#fff')]
+};
+
+fs.mkdirSync(out, { recursive: true });
+for (const [name, [a, b, art]] of Object.entries(icons)) {
+  fs.writeFileSync(path.join(out, name + '.svg'),
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>${r(4, 4, 120, 120, 30, 'url(#g)')}<path d="M4 52V34Q4 4 34 4h60q30 0 30 30v8Q66 34 4 52z" fill="#fff" opacity=".18"/>${art}</svg>`);
+}
+console.log('Made', Object.keys(icons).length, 'icons in', out);
