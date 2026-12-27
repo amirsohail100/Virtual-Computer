@@ -87,5 +87,5 @@ const APPS = {
       body.append(b);
     });
   }},
-  about: { name: 'About', icon: 'ℹ️', open: body => body.append(el('h2', { textContent: 'QuadraOS 0.1' }), 'वेब पर चलने वाला डेमो OS। HTML, CSS और JavaScript से बना।') }
+  about: { name: 'About', icon: 'ℹ️', open: body => body.append(el('h2', { textContent: 'QuadraOS 0.2' }), 'वेब पर चलने वाला डेमो OS। HTML, CSS और JavaScript से बना।') }
 };
