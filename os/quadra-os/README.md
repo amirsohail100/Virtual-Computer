@@ -1,25 +1,19 @@
-# QuadraOS 0.2
-वेब पर चलने वाला OS जैसा डेमो (HTML, CSS, JavaScript)।
-चलाने के लिए `index.html` को ब्राउज़र में खोलें।
+# QuadraOS 0.3
+A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
-- बूट स्क्रीन, डेस्कटॉप आइकन, घड़ी
-- विंडोज़: खींचना, मिनिमाइज़, मैक्सिमाइज़ (title पर double-click भी), बंद करना
-- ग्लास थीम: Glassy, Glassy blur, Full blur
-- लाइव वॉलपेपर: Aurora (डिफ़ॉल्ट), Stars, Waves
-- तैरता टास्कबार और स्टार्ट मेन्यू
-- सर्च (Alt+Space / Ctrl+Space): ऐप्स, फ़ाइलें, हिसाब, वेब सर्च
-- Fullscreen में कीबोर्ड की Windows key (Chrome/Edge)
-- ऐप्स: Files, Notes, Calculator, Terminal, Settings, About
-
-## Files
-- `index.html` — ढाँचा
-- `css/style.css` — बेस डिज़ाइन
-- `css/glass.css` — ग्लास थीम
-- `js/apps.js` — ऐप्स
-- `js/os.js` — विंडो और टास्कबार
-- `js/shell.js` — वॉलपेपर, सर्च, स्टार्ट मेन्यू
+- Boot screen, desktop icons, top bar (active app, date and time)
+- Windows: drag, minimize, maximize, double-click title, snap to left or right edge
+- Glass looks: Glassy, Glassy blur, Full blur
+- Live wallpapers: Aurora, Stars, Waves
+- Large Start menu with Pinned apps, Focus mode and Restart
+- Search: Alt+Space or Ctrl+Space (apps, files, maths, web)
+- Windows key support in fullscreen (Chrome, Edge)
+- Apps: This PC, Files (folders), Notes, Paint, Calculator, Terminal, Settings, About
+- Linux-style shell: pwd ls cd mkdir touch cat rm echo date uname neofetch clear
+- Quadra Focus: Ctrl+Shift+F dims background windows
 
 ## Changelog
-- 0.2 — ग्लास थीम, लाइव वॉलपेपर, सर्च, नया स्टार्ट मेन्यू
-- 0.1 — पहला डेमो
+- 0.3: This PC, folders, Paint, shell commands, new icons, bigger Start menu, snapping, Focus mode
+- 0.2: glass themes, live wallpapers, search
+- 0.1: first demo
