@@ -64,8 +64,8 @@ APPS.terminal.open = body => {
     touch: a => { const f = getFiles(); if (a) store.set('files', { ...f, [full(a)]: f[full(a)] ?? '' }); return ''; },
     cat: a => getFiles()[full(a)] ?? 'cat: no such file',
     rm: a => { const f = getFiles(); if (!(full(a) in f)) return 'rm: no such file'; delete f[full(a)]; store.set('files', f); return ''; },
-    echo: a => a, date: () => String(new Date()), uname: () => 'QuadraOS 0.3 web',
-    neofetch: () => `quadra@web\nOS: QuadraOS 0.3\nCores: ${navigator.hardwareConcurrency}\nScreen: ${screen.width}x${screen.height}`
+    echo: a => a, date: () => String(new Date()), uname: () => 'QuadraOS 0.4 web',
+    neofetch: () => `quadra@web\nOS: QuadraOS 0.4\nCores: ${navigator.hardwareConcurrency}\nScreen: ${screen.width}x${screen.height}`
   };
   inp.onkeydown = e => {
     if (e.key !== 'Enter') return;
@@ -77,27 +77,11 @@ APPS.terminal.open = body => {
   body.append(log, el('div', { className: 'row' }, '$', inp));
 };
 
-const ART = {
-  pc: ['#2b8cff', '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8m-4-4v4"/>'],
-  files: ['#f5a300', '<path d="M3 6h7l2 2h9v11H3z"/>'],
-  notes: ['#f06a3c', '<path d="M6 3h12v18H6zM9 8h6m-6 4h6m-6 4h3"/>'],
-  calc: ['#19a974', '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h1m6 0h1M8 16h1m6 0h1"/>'],
-  terminal: ['#222b3a', '<path d="m5 7 5 5-5 5m8 0h6"/>'],
-  settings: ['#6b7688', '<path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/>'],
-  paint: ['#d6489c', '<path d="M4 20c5 0 2-6 6-6m0 0 9-10 2 2-10 9z"/>'],
-  about: ['#6a5cff', '<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/>']
-};
 Object.values(APPS).forEach(a => a.icon = '');
-const tile = id => el('b', { className: 'tile', style: `--c:${ART[id][0]}`, innerHTML: `<svg viewBox="0 0 24 24">${ART[id][1]}</svg>` });
+const tile = id => el('img', { src: `assets/icons/${id}.svg`, className: 'tile', alt: '', draggable: false });
 
 document.addEventListener('DOMContentLoaded', () => {
-  const ids = ['pc', 'files', 'notes', 'paint', 'calc', 'terminal', 'settings', 'about'];
-  const item = (id, cls) => el('button', { className: cls, onclick: () => openApp(id) }, tile(id), APPS[id].name);
-  $('#icons').replaceChildren(...ids.map(id => item(id, 'icon')));
   const focus = () => document.body.classList.toggle('focus');
-  menu.replaceChildren(menu.querySelector('.find'), el('h3', { textContent: 'Pinned' }), ...ids.map(id => item(id, '')),
-    el('footer', {}, 'Quadra user', btn('Focus mode', focus), btn('Restart', () => location.reload())));
-
   const name = el('b', { textContent: 'QuadraOS' }), time = el('time');
   const bar = el('header', { id: 'topbar' }, name, time);
   document.body.append(bar);
