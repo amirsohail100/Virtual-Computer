@@ -87,5 +87,5 @@ const APPS = {
       body.append(b);
     });
   }},
-  about: { name: 'About', icon: 'ℹ️', open: body => body.append(el('h2', { textContent: 'QuadraOS 0.3' }), 'A web desktop built with HTML, CSS and JavaScript.') }
+  about: { name: 'About', icon: 'ℹ️', open: body => body.append(el('h2', { textContent: 'QuadraOS 0.4' }), 'A web desktop built with HTML, CSS and JavaScript.') }
 };
