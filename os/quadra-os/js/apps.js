@@ -1,4 +1,4 @@
-// नया ऐप जोड़ना हो तो APPS में एक entry डालें
+// To add an app, add an entry to APPS
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem('qos_' + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem('qos_' + k, JSON.stringify(v)); } catch {} }
@@ -8,7 +8,7 @@ const el = (tag, props = {}, ...kids) => {
   e.append(...kids);
   return e;
 };
-const getFiles = () => store.get('files', { 'welcome.txt': 'QuadraOS में आपका स्वागत है!' });
+const getFiles = () => store.get('files', { 'welcome.txt': 'Welcome to QuadraOS!' });
 
 function editor(body, name = 'note.txt') {
   const title = el('input', { value: name, ariaLabel: 'File name' });
@@ -32,7 +32,7 @@ const APPS = {
         const open = el('button', { className: 'btn', textContent: '📄 ' + n, style: 'flex:1;text-align:left' });
         open.onclick = () => editor(body, n);
         const del = el('button', { textContent: '🗑️', ariaLabel: 'Delete ' + n });
-        del.onclick = () => { if (confirm(n + ' delete करें?')) { delete f[n]; store.set('files', f); draw(); } };
+        del.onclick = () => { if (confirm('Delete ' + n + '?')) { delete f[n]; store.set('files', f); draw(); } };
         return el('div', { className: 'row' }, open, del);
       });
       const refresh = el('button', { textContent: '🔄 Refresh' });
@@ -60,12 +60,12 @@ const APPS = {
   }},
   terminal: { name: 'Terminal', icon: '💻', open(body) {
     body.classList.add('term');
-    const log = el('pre', { textContent: 'QuadraOS terminal — help लिखें\n' });
+    const log = el('pre', { textContent: 'Type help\n' });
     const inp = el('input', { ariaLabel: 'Command' });
     const cmds = {
       help: () => 'help, ls, cat <file>, date, echo <text>, clear',
       ls: () => Object.keys(getFiles()).join('\n'),
-      cat: a => getFiles()[a] ?? 'file नहीं मिली',
+      cat: a => getFiles()[a] ?? 'file not found',
       date: () => new Date().toString(),
       echo: a => a
     };
@@ -80,12 +80,12 @@ const APPS = {
     body.append(log, el('div', { className: 'row' }, '$', inp));
   }},
   settings: { name: 'Settings', icon: '⚙️', open(body) {
-    body.append('Wallpaper चुनें:');
+    body.append('Wallpaper');
     [['', 'Ocean'], ['sunset', 'Sunset'], ['slate', 'Slate']].forEach(([cls, label]) => {
       const b = el('button', { className: 'btn', textContent: label });
       b.onclick = () => { document.getElementById('desktop').className = cls; store.set('wall', cls); };
       body.append(b);
     });
   }},
-  about: { name: 'About', icon: 'ℹ️', open: body => body.append(el('h2', { textContent: 'QuadraOS 0.2' }), 'वेब पर चलने वाला डेमो OS। HTML, CSS और JavaScript से बना।') }
+  about: { name: 'About', icon: 'ℹ️', open: body => body.append(el('h2', { textContent: 'QuadraOS 0.3' }), 'A web desktop built with HTML, CSS and JavaScript.') }
 };
