@@ -45,11 +45,11 @@ APPS.settings.open = body => {
     ...list.map(([v, name]) => el('button', { className: 'btn', textContent: name, onclick: () => set(v) }))));
   group('Glass look', [['clear', 'Glassy'], ['frost', 'Glassy blur'], ['full', 'Full blur']], setGlass);
   group('Live wallpaper', [['aurora', 'Aurora'], ['stars', 'Stars'], ['waves', 'Waves']], setWall);
-  body.append(el('button', { className: 'btn', textContent: 'Fullscreen (Windows key चालू करें)', onclick: goFull }));
+  body.append(el('button', { className: 'btn', textContent: 'Fullscreen (enables Windows key)', onclick: goFull }));
 };
 
 // Spotlight
-const q = el('input', { placeholder: 'QuadraOS में खोजें', ariaLabel: 'Search' });
+const q = el('input', { placeholder: 'Search QuadraOS', ariaLabel: 'Search' });
 const list = el('ul', { role: 'listbox' });
 const spot = el('div', { id: 'spot', hidden: true }, el('div', { className: 'box' }, q, list));
 document.body.append(spot);
@@ -68,7 +68,7 @@ function results(text) {
   if (/^[\d\s.+\-*/()]+$/.test(t) && !t.includes('**')) {
     try { const v = Function('return ' + t)(); out.unshift([`🧮 = ${v}`, () => {}]); } catch {}
   }
-  if (t) out.push([`🌐 Web पर खोजें: ${text}`, () => window.open('https://www.google.com/search?q=' + encodeURIComponent(text), '_blank', 'noopener')]);
+  if (t) out.push([`🌐 Search the web: ${text}`, () => window.open('https://www.google.com/search?q=' + encodeURIComponent(text), '_blank', 'noopener')]);
   return out;
 }
 function draw() {
@@ -90,7 +90,7 @@ q.oninput = () => { sel = 0; draw(); };
 spot.onclick = e => { if (e.target === spot) toggleSpot(false); };
 
 // Start menu
-const find = el('button', { className: 'find', textContent: '🔍 Apps और files खोजें', onclick: () => toggleSpot(true) });
+const find = el('button', { className: 'find', textContent: '🔍 Search apps and files', onclick: () => toggleSpot(true) });
 menu.replaceChildren(find, ...Object.entries(APPS).map(([id, a]) =>
   el('button', { onclick: () => openApp(id) }, el('b', { textContent: a.icon }), a.name)));
 
