@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QuadraOS</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/glass.css">
 </head>
-<body>
+<body data-glass="frost">
+<canvas id="live" aria-hidden="true"></canvas>
 <div id="boot"><div class="logo big"><i></i><i></i><i></i><i></i></div><h1>QuadraOS</h1></div>
 <main id="desktop"><div id="icons"></div></main>
 <nav id="menu" hidden></nav>
@@ -17,5 +19,6 @@
 </footer>
 <script src="js/apps.js"></script>
 <script src="js/os.js"></script>
+<script src="js/shell.js"></script>
 </body>
 </html>
