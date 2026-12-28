@@ -22,9 +22,27 @@ const icons = {
   video: ['#ff9966', '#c2185b', r(20, 48, 88, 56, 10, '#1b1030') + r(20, 26, 88, 18, 5, '#fff', 'transform="rotate(-7 64 35)"') + p('m36 39 12-16m12 13 12-16m12 13 12-16', 'none', '#1b1030', 8) + p('m53 61 29 15-29 15z', '#fff')]
 };
 
+// Flat icons (no background tile)
+const flat = art => [null, null, art];
+const folder = (back, front, mark = '') => flat(p('M10 30q0-8 8-8h32l12 13h48q8 0 8 8v55q0 8-8 8H18q-8 0-8-8z', back) + r(10, 46, 108, 60, 8, front) + mark);
+Object.assign(icons, {
+  folder: folder('#2b93d1', '#6ccbf5'),
+  files: folder('#e39b16', '#ffd45c', r(10, 82, 108, 12, 0, '#3aa0e8')),
+  pc: flat(r(10, 18, 108, 76, 8, '#1c6fb8') + r(16, 24, 96, 64, 4, '#55c8f2') + p('M16 24h96L16 88z', '#7fdcfa') + p('M50 94h28l5 16H45z', '#b9c6d2') + r(36, 108, 56, 7, 3, '#dfe7ee')),
+  terminal: flat(r(10, 20, 108, 88, 12, '#20252d', 'stroke="#8b95a5" stroke-width="4"') + p('m30 46 20 16-20 16', 'none', '#fff', 9) + p('M58 84h34', 'none', '#fff', 9)),
+  settings: flat(Array.from({ length: 8 }, (_, i) => r(53, 8, 22, 30, 7, '#aeb9c6', `transform="rotate(${i * 45} 64 64)"`)).join('') + c(64, 64, 42, '#aeb9c6') + c(64, 64, 26, '#56616f') + c(64, 64, 13, '#4aa8f0')),
+  notes: flat(r(24, 14, 80, 104, 10, '#5cc4e8') + r(32, 28, 64, 82, 4, '#f4fbff') + p('M42 46h44M42 62h44M42 78h44M42 94h28', 'none', '#4b7f9c', 5) + [40, 56, 72, 88].map(x => r(x - 3, 6, 7, 20, 3, '#27586e')).join('')),
+  wallpaper: flat(r(12, 20, 104, 88, 14, '#8b6cf0') + c(44, 48, 11, '#ffe08a') + p('m12 92 34-32 24 22 18-16 28 26v2q0 14-14 14H26q-14 0-14-14z', '#3fd0d4'))
+});
+
+for (const k of ['browser', 'calc', 'paint', 'video']) icons[k] = flat(icons[k][2]);
+icons.code = flat(icons.code[2].replaceAll('#fff', '#2ea8ff'));
+icons.about = flat(c(64, 64, 52, '#7b68ee') + c(64, 40, 8, '#fff') + r(56, 54, 16, 46, 8, '#fff'));
+
 fs.mkdirSync(out, { recursive: true });
 for (const [name, [a, b, art]] of Object.entries(icons)) {
   fs.writeFileSync(path.join(out, name + '.svg'),
+    a === null ? `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">${art}</svg>` :
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>${r(4, 4, 120, 120, 30, 'url(#g)')}<path d="M4 52V34Q4 4 34 4h60q30 0 30 30v8Q66 34 4 52z" fill="#fff" opacity=".18"/>${art}</svg>`);
 }
 console.log('Made', Object.keys(icons).length, 'icons in', out);
