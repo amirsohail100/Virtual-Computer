@@ -1,4 +1,4 @@
-# QuadraOS 0.4
+# QuadraOS 0.5
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -17,7 +17,12 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Browser and Video (YouTube) apps; YouTube playback needs a local server such as Live Server
 - Drag and drop apps to Start menu Pinned and to the taskbar; right-click to unpin
 
+- Full glass app windows, accent colors, card-style Settings
+- Lock screen with large clock; calendar panel (click the taskbar clock)
+- Ribbons live wallpaper (default for new users)
+
 ## Changelog
+- 0.5: glass redesign, lock screen, calendar panel, Ribbons wallpaper
 - 0.4: custom icons, Browser, Video, drag and drop pinning
 - 0.3: This PC, folders, Paint, shell commands, new icons, bigger Start menu, snapping, Focus mode
 - 0.2: glass themes, live wallpapers, search
