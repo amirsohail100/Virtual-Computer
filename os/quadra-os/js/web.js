@@ -45,9 +45,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const known = list => pins[list].filter(id => Object.hasOwn(APPS, id));
     const pinned = el('div', { className: 'grid', id: 'pinned' }, ...known('menu').map(id => item(id, '', 'menu')));
     drop(pinned, 'menu');
-    const footer = el('footer', {}, 'Quadra user', btn('Focus mode', () => document.body.classList.toggle('focus')), btn('Restart', () => location.reload()));
-    menu.replaceChildren(find, el('h3', { textContent: 'Pinned (drag here, right-click to unpin)' }), pinned,
-      el('h3', { textContent: 'All apps' }), el('div', { className: 'grid' }, ...Object.keys(APPS).map(id => item(id))), footer);
+    const all = el('div', { className: 'grid all', hidden: true }, ...Object.keys(APPS).map(id => item(id)));
+    const recent = Object.keys(getFiles()).slice(-3).map(f => btn('📄 ' + f, () => { openApp('notes'); editor(tasks.lastChild.win.querySelector('.body'), f); }, 'recent'));
+    const footer = el('footer', {}, el('span', { className: 'avatar', textContent: 'A' }), 'Amir Sohail',
+      btn('⚙', () => openApp('settings')), btn('⏻', () => location.reload()));
+    menu.replaceChildren(find, el('h3', { textContent: 'Pinned Apps' }), pinned, btn('All apps ›', () => all.hidden = !all.hidden, 'recent'), all,
+      el('h3', { textContent: 'Recent Activities' }), ...recent, footer);
     barBox.replaceChildren(...known('bar').map(id => item(id, '', 'bar')));
   }
   function drop(target, list) {
