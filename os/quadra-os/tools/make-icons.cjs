@@ -46,6 +46,12 @@ Object.assign(icons, {
   clock: flat(c(64, 64, 56, '#dfe7ee') + c(64, 64, 47, '#1c2a3d') + p('M64 30v34l22 14', 'none', '#fff', 8) + c(64, 64, 6, '#35e0d0'))
 });
 
+Object.assign(icons, {
+  music: flat(r(8, 8, 112, 112, 28, '#e0447c') + p('M50 90V38l46-10v50', 'none', '#fff', 8) + c(40, 91, 13, '#fff') + c(86, 79, 13, '#fff')),
+  tasks: flat(r(8, 18, 112, 92, 12, '#1c2a3d', 'stroke="#8b9bb0" stroke-width="4"') + p('M18 74h22l12-34 18 56 14-38 8 16h18', 'none', '#35e0d0', 7)),
+  calendar: flat(r(12, 18, 104, 96, 14, '#f4f8ff') + p('M12 46V32q0-14 14-14h76q14 0 14 14v14z', '#2b8cff') + [0, 1, 2].flatMap(i => [0, 1].map(j => r(28 + i * 27, 60 + j * 24, 18, 15, 4, i == 1 && j == 1 ? '#ff5d6c' : '#9aa9bd'))).join(''))
+});
+
 fs.mkdirSync(out, { recursive: true });
 for (const [name, [a, b, art]] of Object.entries(icons)) {
   fs.writeFileSync(path.join(out, name + '.svg'),
