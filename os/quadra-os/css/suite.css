@@ -1,0 +1,17 @@
+.tool.on,.layer.on{background:#35e0d040}
+.toolbox{display:flex;flex-direction:column;gap:4px}.layer{display:flex;gap:4px;border-radius:7px}
+.board{position:relative;width:100%;aspect-ratio:8/5;max-height:100%;background:#fff;touch-action:none;cursor:crosshair}
+.board canvas{position:absolute;inset:0;width:100%;height:100%}
+.split>aside input{width:100%;min-width:0}.split>aside input[type=checkbox]{width:auto}
+.player{flex:1;display:flex;flex-direction:column;gap:8px;min-width:0;overflow:auto}
+.art{width:110px;height:110px;flex:none;border-radius:12px;background:radial-gradient(circle at 50% 35%,#ff7ac8 0 18%,transparent 19%),linear-gradient(#2a1a6e,#7b3ff2 55%,#0b1426 56%,#12c2e9)}
+.viz{width:100%}.controls{justify-content:center;align-items:center;flex-wrap:wrap}
+.eq{display:flex;justify-content:space-around}.eq label{display:flex;flex-direction:column;align-items:center;font-size:11px}.eq input{writing-mode:vertical-lr;direction:rtl;height:70px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.stats .card{padding:8px;gap:4px}.stats canvas{width:100%}
+.scroll{flex:1;overflow:auto;min-height:0}table{width:100%;border-collapse:collapse}td{padding:5px;border-bottom:1px solid #ffffff1a}
+.cal-main{flex:1;display:flex;flex-direction:column;gap:6px;min-width:0}.cal-main .bar{align-items:center;justify-content:space-between}
+.month{flex:1;display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:auto repeat(6,1fr);gap:1px;text-align:center;min-height:0}
+.month button{color:#fff;border:1px solid #ffffff1a;overflow:hidden;display:flex;flex-direction:column;align-items:center}
+.month .dim{opacity:.4}.month .today{border-color:#35e0d0;background:#35e0d026}.month small{width:100%;background:#2b6fd6;border-radius:4px;white-space:nowrap;overflow:hidden;font-size:10px}
+.todo{display:flex;gap:6px;align-items:center}.todo span{flex:1;overflow-wrap:anywhere}.done{text-decoration:line-through;opacity:.6}
+@container (max-width:460px){.stats{grid-template-columns:1fr 1fr}.art{display:none}}
