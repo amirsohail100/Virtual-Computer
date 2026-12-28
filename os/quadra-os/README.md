@@ -1,4 +1,4 @@
-# QuadraOS 0.5
+# QuadraOS 0.6
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -21,7 +21,13 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Lock screen with large clock; calendar panel (click the taskbar clock)
 - Ribbons live wallpaper (default for new users)
 
+- Dark glass UI with traffic-light window buttons and glass mode selector
+- File Explorer: sidebar, breadcrumb, icon grid, preview
+- Code Editor with live HTML preview; terminal system summary and FPS graph
+- Start menu with pinned apps, recent files and power button
+
 ## Changelog
+- 0.6: redesign based on the v0.6 mockup
 - 0.5: glass redesign, lock screen, calendar panel, Ribbons wallpaper
 - 0.4: custom icons, Browser, Video, drag and drop pinning
 - 0.3: This PC, folders, Paint, shell commands, new icons, bigger Start menu, snapping, Focus mode
