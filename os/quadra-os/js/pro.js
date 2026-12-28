@@ -64,8 +64,8 @@ APPS.terminal.open = body => {
     touch: a => { const f = getFiles(); if (a) store.set('files', { ...f, [full(a)]: f[full(a)] ?? '' }); return ''; },
     cat: a => getFiles()[full(a)] ?? 'cat: no such file',
     rm: a => { const f = getFiles(); if (!(full(a) in f)) return 'rm: no such file'; delete f[full(a)]; store.set('files', f); return ''; },
-    echo: a => a, date: () => String(new Date()), uname: () => 'QuadraOS 0.4 web',
-    neofetch: () => `quadra@web\nOS: QuadraOS 0.4\nCores: ${navigator.hardwareConcurrency}\nScreen: ${screen.width}x${screen.height}`
+    echo: a => a, date: () => String(new Date()), uname: () => 'QuadraOS 1.0 web',
+    neofetch: () => `quadra@web\nOS: QuadraOS 1.0\nCores: ${navigator.hardwareConcurrency}\nScreen: ${screen.width}x${screen.height}`
   };
   inp.onkeydown = e => {
     if (e.key !== 'Enter') return;
