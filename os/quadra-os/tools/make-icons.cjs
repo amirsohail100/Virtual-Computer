@@ -39,6 +39,13 @@ for (const k of ['browser', 'calc', 'paint', 'video']) icons[k] = flat(icons[k][
 icons.code = flat(icons.code[2].replaceAll('#fff', '#2ea8ff'));
 icons.about = flat(c(64, 64, 52, '#7b68ee') + c(64, 40, 8, '#fff') + r(56, 54, 16, 46, 8, '#fff'));
 
+Object.assign(icons, {
+  photos: flat(r(8, 20, 112, 88, 14, '#eaf4ff') + r(16, 28, 96, 72, 8, '#3fa9f5') + c(42, 52, 11, '#ffd54a') + p('m16 92 32-30 22 20 18-16 24 22v4q0 8-8 8H24q-8 0-8-8z', '#1f8f6a')),
+  camera: flat(p('M40 30l8-12h32l8 12z', '#9aa7b5') + r(8, 28, 112, 80, 14, '#3a4454') + c(64, 68, 30, '#dfe7ee') + c(64, 68, 21, '#1c6fb8') + c(55, 60, 6, '#fff')),
+  recorder: flat(r(44, 10, 40, 72, 20, '#ff5d6c') + p('M26 60q0 38 38 38t38-38M64 100v18M44 118h40', 'none', '#dfe7ee', 9)),
+  clock: flat(c(64, 64, 56, '#dfe7ee') + c(64, 64, 47, '#1c2a3d') + p('M64 30v34l22 14', 'none', '#fff', 8) + c(64, 64, 6, '#35e0d0'))
+});
+
 fs.mkdirSync(out, { recursive: true });
 for (const [name, [a, b, art]] of Object.entries(icons)) {
   fs.writeFileSync(path.join(out, name + '.svg'),
