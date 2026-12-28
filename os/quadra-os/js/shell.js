@@ -1,5 +1,5 @@
 const live = $('#live'), ctx = live.getContext('2d');
-let wall = store.get('live', 'aurora'), last = 0;
+let wall = store.get('live', 'ribbons'), last = 0;
 document.body.dataset.glass = store.get('glass', 'frost');
 const stars = Array.from({ length: 140 }, () => [Math.random(), Math.random(), Math.random() + .3]);
 const still = matchMedia('(prefers-reduced-motion: reduce)');
@@ -15,6 +15,20 @@ function paint(t) {
     r.addColorStop(0, c + 'bb'); r.addColorStop(1, c + '00');
     ctx.fillStyle = r; ctx.fillRect(0, 0, w, h);
   });
+  if (wall === 'ribbons') {
+    ctx.fillStyle = '#b9d4f5'; ctx.fillRect(0, 0, w, h);
+    ctx.save(); ctx.translate(w / 2, h * .55);
+    const size = Math.min(w, h) * .55;
+    for (let i = 0; i < 12; i++) {
+      ctx.rotate(Math.PI / 6);
+      const petal = ctx.createLinearGradient(0, 0, size, 0);
+      petal.addColorStop(0, '#06207a'); petal.addColorStop(1, i % 2 ? '#2f8cffcc' : '#0a4fe0cc');
+      ctx.fillStyle = petal; ctx.beginPath();
+      ctx.ellipse(size * .45, 0, size * (.52 + .05 * Math.sin(s / 2 + i)), size * .24, Math.sin(s / 3 + i) * .12 + .3, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
   if (wall === 'stars') stars.forEach(([x, y, z]) => {
     ctx.fillStyle = '#fff';
     ctx.fillRect((x * w + s * z * 14) % w, y * h, z * 2, z * 2);
