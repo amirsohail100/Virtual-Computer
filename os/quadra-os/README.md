@@ -1,4 +1,4 @@
-# QuadraOS 1.1
+# QuadraOS 1.2
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -35,7 +35,11 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Resize any window from all edges and corners
 - Camera and microphone need permission (use Live Server); photos and recordings last until reload
 
+- Quadra Paint with layers and shapes; Music player with visualizer and equalizer
+- Task Manager (end task, live stats); Calendar with events and to-do list
+
 ## Changelog
+- 1.2: Paint, Music, Task Manager, Calendar
 - 1.1: four media apps, window resizing
 - 1.0: new wallpaper, icons, menu bar, Notepad, Calculator
 - 0.6: redesign based on the v0.6 mockup
