@@ -1,0 +1,23 @@
+#live{filter:none}
+.win,#menu,.panel,#spot .box,#taskbar,#topbar .drop{background:rgba(34,44,60,calc(var(--a) - .12));backdrop-filter:blur(var(--blur)) saturate(170%);-webkit-backdrop-filter:blur(var(--blur)) saturate(170%)}
+.body,.body.term,.explorer section,.explorer aside{background:transparent}
+.body.term{margin:0;border-radius:0}.card{background:#ffffff0d}
+#topbar{justify-content:flex-start;gap:16px;background:#0b1420a8;white-space:nowrap}
+#topbar button{color:#fff;font-size:13px}#topbar .tray{margin-left:auto;display:flex;gap:14px;align-items:center}
+#topbar .drop{position:fixed;top:32px;display:flex;flex-direction:column;min-width:180px;padding:6px;border-radius:10px;border:1px solid #fff2}
+#topbar .drop button{text-align:left;padding:7px 10px;border-radius:6px}#topbar .drop button:hover{background:#ffffff1f}
+#taskbar{left:50%;right:auto;transform:translateX(-50%);width:max-content;min-width:0;max-width:96vw;gap:6px}
+#clock{display:none}#start{margin:0}#start img{width:30px;height:30px}
+#pins .tile,#tasks img{width:32px;height:32px}#pins [hidden]{display:none!important}
+#glass{position:fixed;right:10px;bottom:18px;z-index:9000}
+.panel{top:34px;bottom:auto}
+.win.calc-win{width:330px;height:510px;min-width:280px;min-height:430px}
+.calc{display:flex;flex-direction:column;gap:8px;flex:1;outline:0}
+.calc .screen{text-align:right;padding:8px 4px;min-height:92px}.calc small{display:block;height:20px;opacity:.65}
+.calc output{display:block;font-size:42px;font-weight:300;overflow:hidden;direction:rtl;white-space:nowrap}
+.calc .pad{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:4px;flex:1}
+.calc .pad button{border-radius:8px;background:#ffffff1c;color:#fff;font-size:18px}.calc .pad button:hover{background:#ffffff33}
+.calc .pad .op{background:#ffffff0d}.calc .pad .eq{background:var(--accent2)}
+.menubar{display:flex;gap:4px}.menubar button{color:#fff;padding:3px 10px;border-radius:6px}.menubar button:hover{background:#fff2}
+.status{display:flex;gap:18px;justify-content:flex-end;font-size:12px;opacity:.75}
+.note{font-family:Consolas,monospace}.note.nowrap{white-space:pre}
