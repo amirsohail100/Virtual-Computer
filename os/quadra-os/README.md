@@ -1,4 +1,4 @@
-# QuadraOS 0.6
+# QuadraOS 1.0
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -26,7 +26,13 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Code Editor with live HTML preview; terminal system summary and FPS graph
 - Start menu with pinned apps, recent files and power button
 
+- One glass style across all windows, menus and dock
+- Quadra Wave live wallpaper; flat SVG icons
+- Top menu bar with status tray, centered dock
+- Notepad with menus and line/column status; new Calculator with keyboard support
+
 ## Changelog
+- 1.0: new wallpaper, icons, menu bar, Notepad, Calculator
 - 0.6: redesign based on the v0.6 mockup
 - 0.5: glass redesign, lock screen, calendar panel, Ribbons wallpaper
 - 0.4: custom icons, Browser, Video, drag and drop pinning
