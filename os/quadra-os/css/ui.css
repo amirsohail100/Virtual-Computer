@@ -1,0 +1,24 @@
+:root{--accent2:#0a6cff}
+body{--a:.48;--blur:30px}body[data-glass=clear]{--a:.25;--blur:10px}body[data-glass=full]{--a:.6;--blur:60px}
+.win,#menu,.panel{background:linear-gradient(145deg,rgba(255,255,255,calc(var(--a) + .16)),rgba(225,236,255,var(--a)));border:1px solid #ffffffa6;box-shadow:inset 0 1px 0 #fff,0 24px 60px #0007}
+.win{border-radius:20px}
+.title,.body{background:transparent}.title{padding:10px 12px;font-weight:600}
+.body:not(.term) :is(input:not([type=range],[type=color]),textarea){background:#ffffff59;border:1px solid #fff9;border-radius:12px}
+.body.term{background:#08101ec4;margin:0 8px 8px;border-radius:14px}
+.item,.card,.explorer section,.explorer aside{background:#ffffff47;border:1px solid #ffffff80;border-radius:14px}
+.explorer aside,.explorer section{padding:8px}
+.btn{background:var(--accent2);border-radius:10px}
+.web{background:#ffffff8c}
+.settings{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.card{padding:14px;display:flex;flex-direction:column;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{padding:7px 12px;border-radius:20px;background:#ffffff80}
+.chips button.on{background:var(--accent2);color:#fff}.chips .dot{width:28px;height:28px;padding:0;background:var(--c);border:2px solid #fff}
+#lock{position:fixed;inset:0;z-index:9990;display:flex;flex-direction:column;align-items:center;padding-top:12vh;gap:14px;color:#fff;border:0;width:100%;background:#0a1a3a40;text-shadow:0 2px 12px #0006;transition:transform .5s,opacity .5s}
+#lock.gone{transform:translateY(-100%);opacity:0;visibility:hidden}
+#lock time{font-size:clamp(64px,13vw,128px);font-weight:700;line-height:1}
+#lock .card{width:min(360px,86vw);text-align:left;backdrop-filter:blur(30px);background:#ffffff26}
+.panel{position:fixed;right:10px;bottom:80px;z-index:9001;width:290px;padding:16px;border-radius:22px;backdrop-filter:blur(var(--blur)) saturate(180%)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font-size:13px;margin:10px 0}
+.cal .today{background:var(--accent2);color:#fff;border-radius:50%}
+#clock{cursor:pointer}
+#icons .icon{text-shadow:0 1px 3px #000,0 0 8px #000a}
