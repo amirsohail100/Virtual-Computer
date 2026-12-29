@@ -61,14 +61,14 @@ APPS.settings.open = body => {
     const now = parseFloat(tune[key] ?? def), num = el('span', { textContent: now });
     return el('label', { className: 'slide' }, label, el('input', { type: 'range', min, max, step: unit ? 1 : .05, value: now, oninput: e => { tune[key] = e.target.value + unit; num.textContent = e.target.value; applyTune(); store.set('tune', tune); } }), num);
   };
-  const papers = [['quadra', 'Quadra', '#153a52,#3fe0d8'], ['ribbons', 'Ribbons', '#b9d4f5,#0a4fe0'], ['aurora', 'Aurora', '#12c2e9,#c471ed'], ['stars', 'Stars', '#0b1d3a,#190b30'], ['waves', 'Waves', '#1e6fd9,#7a5cff']];
+  const papers = [['cyber', 'Cyber', '#141052,#19e6c8'], ['prism', 'Prism', '#18243d,#e3a6ff'], ['horizon', 'Horizon', '#2a1458,#ff5ce1'], ['silk', 'Silk', '#1d5f73,#f3c7e4'], ['quadra', 'Quadra', '#153a52,#3fe0d8'], ['ribbons', 'Ribbons', '#b9d4f5,#0a4fe0'], ['aurora', 'Aurora', '#12c2e9,#c471ed'], ['stars', 'Stars', '#0b1d3a,#190b30'], ['waves', 'Waves', '#1e6fd9,#7a5cff']];
   const pages = {
     'Appearance': () => {
       const thumbs = el('div', { className: 'thumbs' }, ...papers.map(([id, n, c]) => el('button', { textContent: n, className: wall === id ? 'on' : '', style: `background:linear-gradient(135deg,${c})`, onclick: e => { setWall(id); [...thumbs.children].forEach(t => t.classList.toggle('on', t === e.target)); } })));
-      return [card('Wallpaper', thumbs),
+      return [card('Wallpaper', thumbs, btn('Use your own video or YouTube', () => openApp('wallpaper'))),
         card('Glassmorphism & Transparency', slider('Blur strength', '--blur', 0, 80, 40, 'px'), slider('Opacity', '--a', .2, .9, .5, ''), slider('Color boost', '--sat', 100, 250, 190, '%'),
           el('div', { className: 'chips' }, ...['#0a6cff', '#35b8d0', '#8b5cf6', '#e0447c', '#16a36a'].map(c => el('button', { className: 'dot', style: '--c:' + c, ariaLabel: 'Accent ' + c, onclick: () => setAccent(c) })))),
-        card('Glass mode', el('div', { className: 'chips' }, ...[['Standard', 'frost'], ['Ultra Glass', 'clear'], ['Performance', 'full']].map(([n, m]) => el('button', { textContent: n, onclick: () => { setGlass(m); if (n === 'Performance') { tune['--blur'] = '0px'; setTimeout(applyTune); } } }))))];
+        card('Glass mode', el('div', { className: 'chips' }, ...[['Standard', 'frost'], ['Ultra Glass', 'clear'], ['Performance', 'full']].map(([n, m]) => el('button', { textContent: n, onclick: () => { setGlass(m); if (n === 'Performance') { tune['--blur'] = '0px'; setTimeout(() => { applyTune(); store.set('tune', tune); }); } } }))))];
     },
     'System': () => [card('This device', `QuadraOS 1.4 | ${navigator.hardwareConcurrency} CPU threads | ${screen.width}×${screen.height}`), card('Display', btn('Fullscreen', goFull), btn('Lock screen', () => lock.classList.remove('gone')))],
     'Storage': () => { const u = JSON.stringify(localStorage).length / 1024; return [card('Browser storage', el('progress', { max: 5120, value: u }), u.toFixed(1) + ' KB of about 5 MB used')]; },
