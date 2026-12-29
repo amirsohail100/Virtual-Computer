@@ -52,6 +52,11 @@ Object.assign(icons, {
   calendar: flat(r(12, 18, 104, 96, 14, '#f4f8ff') + p('M12 46V32q0-14 14-14h76q14 0 14 14v14z', '#2b8cff') + [0, 1, 2].flatMap(i => [0, 1].map(j => r(28 + i * 27, 60 + j * 24, 18, 15, 4, i == 1 && j == 1 ? '#ff5d6c' : '#9aa9bd'))).join(''))
 });
 
+Object.assign(icons, {
+  sql: flat([92, 68, 44].map(y => p(`M24 ${y - 12}v24q0 14 40 14t40-14V${y - 12}z`, '#2b8cff', '#bfe0ff', 3)).join('') + '<ellipse cx="64" cy="32" rx="40" ry="14" fill="#7cc4ff"/>'),
+  editor: flat(r(8, 24, 112, 80, 14, '#7b3ff2') + p('M50 44v40l36-20z', '#fff') + r(20, 112, 88, 8, 4, '#35e0d0'))
+});
+
 fs.mkdirSync(out, { recursive: true });
 for (const [name, [a, b, art]] of Object.entries(icons)) {
   fs.writeFileSync(path.join(out, name + '.svg'),
