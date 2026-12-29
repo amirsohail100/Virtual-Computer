@@ -130,7 +130,10 @@ APPS.calendar = { name: 'Calendar & Tasks', icon: '', open(body) {
       const list = events[key(d)] ?? [];
       return el('button', { className: (d.getMonth() !== month.getMonth() ? 'dim ' : '') + (key(d) === key(new Date()) ? 'today' : ''), title: 'Click to add an event',
         onclick: () => { const t = prompt('Event on ' + d.toDateString())?.trim(); if (t) { store.set('events', { ...events, [key(d)]: [...list, t] }); drawMonth(); } } },
-        String(d.getDate()), ...list.map(t => el('small', { textContent: t })));
+        String(d.getDate()), ...list.map((t, n) => el('small', { textContent: t, title: 'Click to delete', onclick: e => {
+          e.stopPropagation();
+          if (confirm(`Delete event "${t}"?`)) { store.set('events', { ...events, [key(d)]: list.filter((_, j) => j !== n) }); drawMonth(); }
+        } })));
     }));
   };
   const edit = fn => { const all = store.get('todos', []); fn(all); store.set('todos', all); drawTodos(); };
