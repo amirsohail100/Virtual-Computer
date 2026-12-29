@@ -2,17 +2,27 @@ const pic = (n, alt = '') => el('img', { src: `assets/icons/${n}.svg`, alt, drag
 
 function fileManager(body, dir = '', back = []) {
   const files = getFiles(), go = d => fileManager(body, d, [...back, dir]);
-  const dirs = getDirs().filter(d => parent(d) === dir), names = Object.keys(files).filter(f => parent(f) === dir);
+  const dirs = getDirs().filter(d => parent(d) === dir), names = Object.keys(files).filter(f => parent(f) === dir && !store.get('trash', []).includes(f));
   const preview = el('figure', { textContent: 'Select a file to preview' });
   const main = el('main');
-  const entry = (label, icon, open, show) => {
+  let picked;
+  const remove = () => {
+    if (!picked) return toast('Select a file or folder first');
+    const [path, isDir] = picked;
+    if (isDir && (Object.keys(files).some(f => parent(f) === path) || getDirs().some(d => parent(d) === path))) return toast('Folder is not empty');
+    if (!confirm(`Delete ${base(path)}?`)) return;
+    if (isDir) store.set('dirs', getDirs().filter(d => d !== path));
+    else { const all = getFiles(); delete all[path]; store.set('files', all); }
+    fileManager(body, dir, back);
+  };
+  const entry = (label, icon, open, show, path) => {
     const b = el('button', { ondblclick: open }, pic(icon), label);
-    b.onclick = () => { [...main.children].forEach(x => x.classList.toggle('on', x === b)); preview.textContent = show; };
+    b.onclick = () => { picked = [path, icon === 'folder']; [...main.children].forEach(x => x.classList.toggle('on', x === b)); preview.textContent = show; };
     b.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); open(); } };
     main.append(b);
   };
-  dirs.forEach(d => entry(base(d), 'folder', () => go(d), 'Folder: ' + base(d)));
-  names.forEach(f => entry(base(f), 'file', () => editor(body, f), files[f].slice(0, 400)));
+  dirs.forEach(d => entry(base(d), 'folder', () => go(d), 'Folder: ' + base(d), d));
+  names.forEach(f => entry(base(f), 'file', () => editor(body, f), files[f].slice(0, 400), f));
   const add = folder => {
     const n = prompt(folder ? 'Folder name' : 'File name')?.trim().replaceAll('/', '-');
     if (!n) return;
@@ -25,7 +35,7 @@ function fileManager(body, dir = '', back = []) {
   body.replaceChildren(el('div', { className: 'fx' },
     el('nav', {}, btn('←', () => back.length && fileManager(body, back.at(-1), back.slice(0, -1)), ''), btn('↑', () => go(parent(dir)), ''),
       el('span', { className: 'crumb', textContent: ['This PC', 'Quadra OS', ...dir.split('/').filter(Boolean)].join('  ›  ') }),
-      btn('+ File', () => add(false)), btn('+ Folder', () => add(true))),
+      btn('+ File', () => add(false)), btn('+ Folder', () => add(true)), btn('Delete', remove)),
     el('aside', {}, el('b', { textContent: '★ Quick Access' }), ...getDirs().filter(d => !parent(d)).map(d => btn(d, () => go(d), '')),
       el('b', { textContent: 'This PC' }), btn('Quadra Drive (C:)', () => go(''), ''), el('progress', { max: 5120, value: used }), `${used.toFixed(1)} KB of ~5 MB`),
     main, preview, el('footer', { textContent: `${dirs.length + names.length} items. Double-click to open.` })));
