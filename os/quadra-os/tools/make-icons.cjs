@@ -57,6 +57,11 @@ Object.assign(icons, {
   editor: flat(r(8, 24, 112, 80, 14, '#7b3ff2') + p('M50 44v40l36-20z', '#fff') + r(20, 112, 88, 8, 4, '#35e0d0'))
 });
 
+Object.assign(icons, {
+  mail: flat(r(8, 24, 112, 82, 14, '#2b8cff') + p('m16 36 48 36 48-36', 'none', '#fff', 9)),
+  cloud: flat(p('M34 102q-26 0-26-24 0-20 22-24 4-28 34-28 28 0 34 28 22 2 22 24t-26 24z', '#4fc3ff', '#e4f6ff', 4))
+});
+
 fs.mkdirSync(out, { recursive: true });
 for (const [name, [a, b, art]] of Object.entries(icons)) {
   fs.writeFileSync(path.join(out, name + '.svg'),
