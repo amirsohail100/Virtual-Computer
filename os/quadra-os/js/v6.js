@@ -44,7 +44,7 @@ APPS.code = { name: 'Code Editor', icon: '', open(body) {
 const shell = APPS.terminal.open;
 APPS.terminal = { name: 'Quadra Terminal', icon: '', open(body) {
   shell(body);
-  const info = `quadra-os@system\n----------------\nOS: QuadraOS 1.3 (web)\nShell: Quadra shell\nCPU threads: ${navigator.hardwareConcurrency}\nResolution: ${innerWidth}x${innerHeight}`;
+  const info = `quadra-os@system\n----------------\nOS: QuadraOS 1.4 (web)\nShell: Quadra shell\nCPU threads: ${navigator.hardwareConcurrency}\nResolution: ${innerWidth}x${innerHeight}`;
   const sw = el('div', { className: 'sw' }, ...['#e5484d', '#3ecf6e', '#f5c542', '#3b8cff', '#b06cf5', '#2fd4d4', '#eee'].map(c => el('i', { style: 'background:' + c })));
   const graph = el('canvas', { className: 'graph', width: 600, height: 56 });
   body.prepend(el('div', { className: 'neo' }, pic('logo'), el('div', {}, el('pre', { textContent: info }), sw)), graph);
