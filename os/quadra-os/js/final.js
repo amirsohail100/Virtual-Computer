@@ -70,7 +70,7 @@ APPS.settings.open = body => {
           el('div', { className: 'chips' }, ...['#0a6cff', '#35b8d0', '#8b5cf6', '#e0447c', '#16a36a'].map(c => el('button', { className: 'dot', style: '--c:' + c, ariaLabel: 'Accent ' + c, onclick: () => setAccent(c) })))),
         card('Glass mode', el('div', { className: 'chips' }, ...[['Standard', 'frost'], ['Ultra Glass', 'clear'], ['Performance', 'full']].map(([n, m]) => el('button', { textContent: n, onclick: () => { setGlass(m); if (n === 'Performance') { tune['--blur'] = '0px'; setTimeout(applyTune); } } }))))];
     },
-    'System': () => [card('This device', `QuadraOS 1.3 | ${navigator.hardwareConcurrency} CPU threads | ${screen.width}×${screen.height}`), card('Display', btn('Fullscreen', goFull), btn('Lock screen', () => lock.classList.remove('gone')))],
+    'System': () => [card('This device', `QuadraOS 1.4 | ${navigator.hardwareConcurrency} CPU threads | ${screen.width}×${screen.height}`), card('Display', btn('Fullscreen', goFull), btn('Lock screen', () => lock.classList.remove('gone')))],
     'Storage': () => { const u = JSON.stringify(localStorage).length / 1024; return [card('Browser storage', el('progress', { max: 5120, value: u }), u.toFixed(1) + ' KB of about 5 MB used')]; },
     'Apps': () => [card('Installed apps', ...Object.entries(APPS).map(([id, a]) => tool(a.name, () => openApp(id))))]
   };
