@@ -1,4 +1,4 @@
-# QuadraOS 1.2
+# QuadraOS 1.3
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -38,7 +38,16 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Quadra Paint with layers and shapes; Music player with visualizer and equalizer
 - Task Manager (end task, live stats); Calendar with events and to-do list
 
+- Calculator: Standard, Scientific (degrees), Converter, history
+- Settings with sidebar, wallpaper thumbnails and glass sliders
+- SQL Studio (sql.js, needs internet; sample data) and Video editor (trim, color, video-only export)
+- Stronger glass effect
+
+## Not built yet
+- Mail, Cloud Drive (need a server), AI copilot, browser tabs
+
 ## Changelog
+- 1.3: Calculator modes, Settings, SQL Studio, Video editor
 - 1.2: Paint, Music, Task Manager, Calendar
 - 1.1: four media apps, window resizing
 - 1.0: new wallpaper, icons, menu bar, Notepad, Calculator
