@@ -23,7 +23,7 @@ APPS.settings.open = body => {
     card('Storage', el('progress', { max: 5120, value: used }), used.toFixed(1) + ' KB used'),
     card('Display', btn('Enter fullscreen', goFull), btn('Lock screen', () => lock.classList.remove('gone')))));
 };
-APPS.about.open = body => body.append(el('h2', { textContent: 'QuadraOS 1.0' }), 'A web desktop built with HTML, CSS and JavaScript.');
+APPS.about.open = body => body.append(el('h2', { textContent: 'QuadraOS 1.3' }), 'A web desktop built with HTML, CSS and JavaScript.');
 
 const big = el('time'), day = el('div');
 const lock = el('button', { id: 'lock', ariaLabel: 'Unlock' }, big, day,
