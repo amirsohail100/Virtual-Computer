@@ -1,4 +1,4 @@
-# QuadraOS 1.3
+# QuadraOS 1.4
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -44,9 +44,12 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Stronger glass effect
 
 ## Not built yet
-- Mail, Cloud Drive (need a server), AI copilot, browser tabs
+- AI copilot; real email, chat and cloud sync (need a server)
+
+- Mail (local demo), Cloud Drive (local files, star, trash), Browser with tabs and history
 
 ## Changelog
+- 1.4: Mail, Cloud Drive, tabbed Browser
 - 1.3: Calculator modes, Settings, SQL Studio, Video editor
 - 1.2: Paint, Music, Task Manager, Calendar
 - 1.1: four media apps, window resizing
