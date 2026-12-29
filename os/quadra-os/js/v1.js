@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
     clock.textContent = new Date().toLocaleString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   };
   tick(); setInterval(tick, 1000);
-  title.textContent = 'QuadraOS 1.0';
+  title.textContent = 'QuadraOS 1.3';
   $('#start').replaceChildren(pic('logo', 'Start'));
   document.body.append($('#glass'));
   new MutationObserver(() => {
