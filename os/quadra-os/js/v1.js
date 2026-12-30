@@ -118,8 +118,4 @@ document.addEventListener('DOMContentLoaded', () => {
   title.textContent = 'QuadraOS 1.4';
   $('#start').replaceChildren(pic('logo', 'Start'));
   document.body.append($('#glass'));
-  new MutationObserver(() => {
-    const open = [...tasks.children].map(t => t.textContent.trim());
-    document.querySelectorAll('#pins button').forEach(p => p.hidden = open.includes(p.title));
-  }).observe(tasks, { childList: true });
 });
