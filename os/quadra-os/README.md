@@ -1,4 +1,4 @@
-# QuadraOS 1.5
+# QuadraOS 1.6
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -51,6 +51,8 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Live wallpapers: Cyber Aurora, Prism Matrix, Neon Horizon, Liquid Silk, your own video, or a YouTube link
 - New boot screen
 - File Explorer can delete files and empty folders; calendar events can be deleted
+
+- Desktop column (left or right), notification centre, lock screen, droplet cursor. See CHANGELOG.md
 
 ## Changelog
 - 1.5: new wallpapers, video and YouTube wallpaper, boot screen, bug fixes
