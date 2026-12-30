@@ -1,0 +1,5 @@
+/* Boot screen */
+#boot{background:radial-gradient(circle at 50% 35%,#1d2f6b,#0a0f24 70%);gap:18px}
+#boot img{width:92px;filter:drop-shadow(0 0 24px #35e0d088)}#boot h1{font-weight:300;letter-spacing:.14em;font-size:28px}
+#boot .load{width:180px;height:4px;border-radius:4px;background:#ffffff1f;overflow:hidden}#boot .load::after{content:"";display:block;height:100%;width:40%;border-radius:4px;background:linear-gradient(90deg,#35e0d0,#8b6cff);animation:slide 1s infinite ease-in-out}
+@keyframes slide{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
