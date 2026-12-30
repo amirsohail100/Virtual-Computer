@@ -1,0 +1,7 @@
+/* Start menu: blurred panel with a tidy six-column grid */
+#menu{width:min(620px,94vw);max-height:calc(100% - 130px);bottom:80px;padding:24px 28px;border-radius:16px}
+#menu .grid{grid-template-columns:repeat(6,1fr);gap:6px}
+#menu .grid button{padding:8px 2px;font-size:11px;line-height:1.25;border-radius:8px}
+#menu .grid .tile{width:34px;height:34px;margin:0 auto 5px}
+#menu .find{border-radius:8px}
+@media(max-width:620px){#menu .grid{grid-template-columns:repeat(4,1fr)}}
