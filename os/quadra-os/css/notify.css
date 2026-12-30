@@ -1,0 +1,4 @@
+.panel.centre{top:36px;bottom:84px;right:8px;width:min(320px,94vw);display:flex;flex-direction:column;gap:10px;overflow:auto}
+.panel.centre[hidden]{display:none}.centre .head{justify-content:space-between;align-items:center}
+.centre .feed{flex:1;min-height:60px;overflow:auto;display:flex;flex-direction:column;gap:6px}.centre .feed .card{padding:10px;gap:3px}
+.centre .cal{margin:0;gap:4px}.centre .cal span{padding:4px 0}
