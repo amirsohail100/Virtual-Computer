@@ -2,8 +2,4 @@
 .wallmedia.yt{inset:50% auto auto 50%;width:max(100vw,177.8vh);height:max(100vh,56.25vw);transform:translate(-50%,-50%)}
 .walls{display:grid;grid-template-columns:1fr 1fr;gap:8px}.walls button{height:58px;border-radius:12px;color:#fff;border:1px solid #fff4;text-shadow:0 1px 4px #000}
 .w-cyber{background:linear-gradient(120deg,#141052,#19e6c8,#8a5cff)}.w-prism{background:linear-gradient(120deg,#18243d,#7fb6ff,#e3a6ff)}.w-horizon{background:linear-gradient(#120a2c,#8b2fbf,#3fe8ff)}.w-silk{background:linear-gradient(120deg,#1d5f73,#8fd6d8,#f3c7e4)}
-#boot{background:radial-gradient(circle at 50% 35%,#1d2f6b,#0a0f24 70%);gap:18px}
-#boot img{width:92px;filter:drop-shadow(0 0 24px #35e0d088)}#boot h1{font-weight:300;letter-spacing:.14em;font-size:28px}
-#boot .load{width:180px;height:4px;border-radius:4px;background:#ffffff1f;overflow:hidden}#boot .load::after{content:"";display:block;height:100%;width:40%;border-radius:4px;background:linear-gradient(90deg,#35e0d0,#8b6cff);animation:slide 1s infinite ease-in-out}
-@keyframes slide{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
 #icons{gap:2px}#icons .icon{width:76px;padding:5px 2px;font-size:11px;line-height:1.2}#icons .tile{width:36px;height:36px;margin-bottom:3px}
