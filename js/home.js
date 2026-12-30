@@ -26,7 +26,7 @@ const SYSTEMS = [
   { id: 'nokia', name: 'Nokia 3310', ready: true, path: 'os/nokia/index.html',
     desc: 'The classic keypad phone with working physical buttons, menus and the famous Snake game.',
     preview: '<div class="nk"><div class="nk-spk"></div><div class="nk-scr"><b>NOKIA</b><i>Menu</i><u>Snake II</u></div><div class="nk-nav"><span></span><em></em></div><div class="nk-keys"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>' },
-  { id: 'quadra', name: 'Quadra OS', ready: false, path: 'os/quadra-os/index.html',
+  { id: 'quadra', name: 'Quadra OS', ready: true, path: 'os/quadra-os/index.html',
     desc: 'My own custom OS, built around the Quadra AI model and the Quadra Code command-line tool.',
     preview: '<div class="mon qd-p"><div class="qbar"><b>Q</b><span></span></div><div class="qwin"><i>quadra ›</i><i>code .</i><i class="g">▌</i></div><div class="qglow"></div></div>' }
 ];
