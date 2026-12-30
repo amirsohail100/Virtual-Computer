@@ -1,0 +1,6 @@
+#lock{justify-content:space-between;padding:12vh 16px 9vh;background:linear-gradient(#0b123033,#0b1230aa);backdrop-filter:blur(14px) brightness(.8);-webkit-backdrop-filter:blur(14px) brightness(.8)}
+#lock .when{text-align:center}#lock time{display:block;font-size:clamp(72px,15vw,150px);font-weight:200;letter-spacing:.02em}
+#lock .when div{font-size:22px;font-weight:500}
+#lock .who{display:flex;flex-direction:column;align-items:center;gap:8px}
+#lock .who span{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:32px;background:linear-gradient(135deg,#35e0d0,#8b6cff);border:2px solid #fff9}
+#lock .who b{font-size:19px}#lock .who small{padding:8px 18px;border-radius:20px;background:#ffffff26;border:1px solid #fff4}
