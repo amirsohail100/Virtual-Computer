@@ -1,0 +1,8 @@
+#taskbar{align-items:center;padding:0 12px;overflow:visible}
+#tasks{overflow:visible;align-items:center}#tasks:empty{display:none}#tasks button.dup{display:none}
+#pins button,#tasks button,#start,#find{position:relative;width:42px;height:42px;display:flex;align-items:center;justify-content:center;padding:0;border-radius:10px;box-shadow:none}
+#pins button.running::after,#tasks button::after{content:"";position:absolute;bottom:-2px;left:16px;width:10px;height:3px;border-radius:3px;background:#cfd8e3}
+#pins button.active::after,#tasks button.active::after{left:12px;width:18px;background:#35e0d0}
+#pins button.active,#tasks button.active{background:#ffffff1f;box-shadow:none}
+#find{font-size:26px;line-height:1}
+@media(max-width:900px){#glass{display:none}}
