@@ -1,0 +1,3 @@
+/* Droplet cursor */
+html,body{cursor:url(../assets/cursors/arrow.svg) 3 2,auto}
+button,select,a,label,input[type=range],input[type=checkbox]{cursor:url(../assets/cursors/pointer.svg) 3 2,pointer}
