@@ -6,3 +6,11 @@
 #pins button.active,#tasks button.active{background:#ffffff1f;box-shadow:none}
 #find{font-size:26px;line-height:1}
 @media(max-width:900px){#glass{display:none}}
+/* No scroll arrows or icons escaping the dock, even with many apps open */
+#taskbar{max-width:96vw}
+#pins,#start,#find{flex:none}
+#tasks{flex:0 1 auto;min-width:0;height:54px;padding:0 3px;overflow:auto hidden;scrollbar-width:none}
+#tasks::-webkit-scrollbar{display:none}
+#tasks button{flex:none}
+#tasks button::after,#pins button.running::after{bottom:1px}
+#start:hover,#find:hover,#pins button:hover,#tasks button:hover{transform:translateY(-2px)}
