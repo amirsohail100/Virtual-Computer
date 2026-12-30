@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.1
+- Fixed the slider on taskbar hover, windows opening below the desktop, Escape not closing panels
+- Focus moves to the next window on close; new search icon
+
+## 1.6.1
+- Fixed taskbar icons popping out of the dock and scroll arrows appearing
+
 ## 1.6
 - Desktop icons in one column, left or right, add and remove
 - Pinned taskbar apps keep their place and show a running mark
