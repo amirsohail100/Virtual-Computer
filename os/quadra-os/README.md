@@ -1,4 +1,4 @@
-# QuadraOS 1.7
+# QuadraOS 1.8
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -55,7 +55,8 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - Desktop column (left or right), notification centre, lock screen, droplet cursor. See CHANGELOG.md
 
 - Movable side dock; wallpaper previews; file details pane; Media Player
-- Desktop right-click menu; Alt+D, Alt+E, Alt+W
+- Desktop right-click menu
+- Windows, macOS and Linux shortcuts (F1 lists them); virtual desktops; Alt+Tab
 
 ## Changelog
 - 1.5: new wallpapers, video and YouTube wallpaper, boot screen, bug fixes
