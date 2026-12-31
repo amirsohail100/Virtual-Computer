@@ -1,0 +1,4 @@
+.gallery{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;align-content:start}
+.gallery button{color:#fff;padding:4px;border-radius:12px;border:2px solid transparent;background:#ffffff14}.gallery button.on{border-color:#35e0d0}
+.gallery :is(canvas,img,video){display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.gallery span{display:block;font-size:12px;padding:4px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
