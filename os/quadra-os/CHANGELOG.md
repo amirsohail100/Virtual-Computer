@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.8
+- Windows, macOS and Linux shortcuts, virtual desktops, Alt+Tab, shortcut help (F1)
+
 ## 1.7
 - Side dock in the taskbar style, movable; add button removed
 - Wallpaper gallery with previews, file details, Media Player, desktop menu, shortcuts
