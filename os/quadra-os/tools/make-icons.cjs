@@ -62,6 +62,8 @@ Object.assign(icons, {
   cloud: flat(p('M34 102q-26 0-26-24 0-20 22-24 4-28 34-28 28 0 34 28 22 2 22 24t-26 24z', '#4fc3ff', '#e4f6ff', 4))
 });
 
+icons.shortcuts = flat(r(8, 30, 112, 70, 12, '#3a4a66') + [0, 1, 2, 3].flatMap(i => [0, 1].map(j => r(20 + i * 24, 42 + j * 18, 16, 12, 3, '#fff'))).join('') + r(36, 80, 56, 10, 4, '#35e0d0'));
+
 fs.mkdirSync(out, { recursive: true });
 for (const [name, [a, b, art]] of Object.entries(icons)) {
   fs.writeFileSync(path.join(out, name + '.svg'),
