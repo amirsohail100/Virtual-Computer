@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7
+- Side dock in the taskbar style, movable; add button removed
+- Wallpaper gallery with previews, file details, Media Player, desktop menu, shortcuts
+
 ## 1.6.1
 - Fixed the slider on taskbar hover, windows opening below the desktop, Escape not closing panels
 - Focus moves to the next window on close; new search icon
