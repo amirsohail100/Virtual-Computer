@@ -1,0 +1,4 @@
+.filehead{display:flex;align-items:center;gap:8px}.filehead img{width:28px}.filehead b{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.props{position:absolute;right:8px;top:92px;bottom:8px;width:230px;overflow:auto;padding:12px;border-radius:12px;background:#142033f2;border:1px solid #fff3}.props[hidden]{display:none}
+.details{display:grid;grid-template-columns:auto 1fr;gap:4px 8px;font-size:12px;white-space:normal}.details dt{opacity:.65}.details dd{overflow-wrap:anywhere}
+.fx figure img{width:40px;display:block}
