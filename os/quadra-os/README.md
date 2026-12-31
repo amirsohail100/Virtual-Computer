@@ -1,4 +1,4 @@
-# QuadraOS 1.6
+# QuadraOS 1.7
 A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 
 ## Features
@@ -53,6 +53,9 @@ A web desktop built with HTML, CSS and JavaScript. Open `index.html` to run it.
 - File Explorer can delete files and empty folders; calendar events can be deleted
 
 - Desktop column (left or right), notification centre, lock screen, droplet cursor. See CHANGELOG.md
+
+- Movable side dock; wallpaper previews; file details pane; Media Player
+- Desktop right-click menu; Alt+D, Alt+E, Alt+W
 
 ## Changelog
 - 1.5: new wallpapers, video and YouTube wallpaper, boot screen, bug fixes
