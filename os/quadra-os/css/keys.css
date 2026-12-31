@@ -1,0 +1,3 @@
+.win.away{display:none}
+.switcher{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);z-index:9600;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:90vw;padding:16px;border-radius:18px;background:#152238e6;border:1px solid #fff4;backdrop-filter:blur(30px);color:#fff}
+.switcher[hidden]{display:none}.switcher div{width:130px;padding:28px 8px;text-align:center;border-radius:12px;background:#ffffff14;border:2px solid transparent}.switcher .on{border-color:#35e0d0;background:#35e0d033}
