@@ -1,8 +1,7 @@
-#icons{flex-direction:column;flex-wrap:nowrap;align-items:center;width:88px;overflow:hidden auto;scrollbar-width:none;padding:10px 4px;gap:4px}
-body[data-side=right] #icons{margin-left:auto}
-#icons .icon{flex:none;width:78px}
-#icons .icon.add{font-size:22px;height:40px;width:40px;border-radius:50%;border:1px dashed #fff8}
-.picker{left:96px;right:auto;top:40px;bottom:84px;overflow:auto;width:230px;display:flex;flex-direction:column;gap:2px}
-.picker[hidden]{display:none}body[data-side=right] .picker{left:auto;right:96px}
-.picker button{display:flex;align-items:center;gap:10px;color:#fff;padding:6px;border-radius:8px}.picker button:hover{background:#ffffff22}.picker img{width:26px}
-#icons .icon img{display:block;width:40px;height:40px;margin:0 auto 4px}
+#icons{position:absolute;left:8px;height:auto;max-height:calc(100% - 12px);width:58px;display:flex;flex-direction:column;flex-wrap:nowrap;align-items:center;gap:6px;padding:6px 0 10px;overflow:hidden auto;scrollbar-width:none;border-radius:22px;border:1px solid #ffffff3d;background:linear-gradient(135deg,#ffffff24,#ffffff08),rgba(22,34,52,.4);backdrop-filter:blur(40px) saturate(190%);-webkit-backdrop-filter:blur(40px) saturate(190%);box-shadow:inset 0 1px 0 #ffffff59,0 18px 40px #0007}
+body[data-side=right] #icons{left:auto;right:8px}
+#icons.moving{opacity:.75}
+#icons .icon{flex:none;width:42px;height:42px;padding:0;margin:0;display:grid;place-items:center;border-radius:10px}
+#icons .icon img{width:32px;height:32px;margin:0;transition:transform .15s}
+#icons .icon:hover img{transform:scale(1.12)}
+.dockgrip{flex:none;width:28px;height:12px;cursor:grab;touch-action:none;background:linear-gradient(#fff9,#fff9) center/22px 3px no-repeat}
