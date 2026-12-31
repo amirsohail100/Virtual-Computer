@@ -53,8 +53,8 @@ APPS.wallpaper.open = body => {
 };
 if (!store.get('walls')) { setWall('cyber'); store.set('walls', 1); }
 
-APPS.about.open = body => body.append(el('h2', { textContent: 'QuadraOS 1.6' }), 'A web desktop built with HTML, CSS and JavaScript.');
+APPS.about.open = body => body.append(el('h2', { textContent: 'QuadraOS 1.7' }), 'A web desktop built with HTML, CSS and JavaScript.');
 document.addEventListener('DOMContentLoaded', () => {
-  $('#topbar b').textContent = 'QuadraOS 1.6';
+  $('#topbar b').textContent = 'QuadraOS 1.7';
   new MutationObserver(() => $('#glass').value = document.body.dataset.glass).observe(document.body, { attributes: true, attributeFilter: ['data-glass'] });
 });
